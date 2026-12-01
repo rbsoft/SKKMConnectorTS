@@ -169,11 +169,11 @@ npm pack
 ### Подключить npm-пакет
 
 ```sh
-npm install /путь/RBSoftSkkm-2.1.0.tgz
+npm install /путь/RBSoftSkkm-1.0.0.1211.tgz
 ```
 
 ### Подключить локальный проект
 
 Выполните npm run build в каталоге коннектора, затем npm install /путь/SKKMConnectorTS в приложении.
 
-Для сумм с полной точностью C# decimal передавайте `new Decimal("12345678901234567890.12")`. Обычный Date в CorrectionDataDate передаётся в UTC. Для даты без часового пояса используйте ISO-строку. Предыдущий интерфейс доступен из `RBSoftSkkm/legacy` ([руководство](LEGACY.md)).
+Для сумм с полной точностью C# decimal передавайте `new Decimal("12345678901234567890.12")`. Обычный Date в CorrectionDataDate передаётся в UTC. Для даты без часового пояса используйте ISO-строку.
