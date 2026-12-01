@@ -1,4 +1,6 @@
-# skkmconnectorts - документация по API
+# REST API и интерфейс RBSoftSkkm/legacy
+
+Справочник для прежнего TypeScript-интерфейса. Точка входа актуального коннектора и пример работы приведены в [README.md](README.md).
 
 - Базовый путь вебсервиса: `/PrintService/api/v4`
 - Транспорт: HTTP или HTTPS (`UseHttps = true`), порт по умолчанию `4398`

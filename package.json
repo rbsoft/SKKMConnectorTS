@@ -1,6 +1,6 @@
 {
   "name": "RBSoftSkkm",
-  "version": "1.0.0",
+  "version": "2.1.0",
   "description": "TypeScript-коннектор к Серверу ККМ.",
   "type": "module",
   "main": "./dist/index.js",
@@ -9,20 +9,28 @@
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
+    },
+    "./legacy": {
+      "types": "./dist/legacy.d.ts",
+      "import": "./dist/legacy.js"
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "Методы.md",
+    "Примеры использования.md",
+    "LEGACY.md",
+    "API.md"
   ],
   "engines": {
     "node": ">=18"
   },
   "scripts": {
     "build": "tsc",
-    "clean": "rm -rf dist",
+    "clean": "node -e \"require('node:fs').rmSync('dist', {recursive:true, force:true})\"",
     "prepublishOnly": "npm run clean && npm run build",
     "dev": "tsx watch src/index.ts",
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "npm run build && node --test tests/connector.test.mjs",
     "docs": "npm run build && documentation build dist/index.d.ts -f html -o docs"
   },
   "keywords": [
@@ -48,6 +56,7 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "zod": "^4.4.3"
+    "entities": "^7.0.1",
+    "jsonc-parser": "^3.3.1"
   }
 }
